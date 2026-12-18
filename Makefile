@@ -1,3 +1,6 @@
+dev: ## Запустить dev-сервер FastAPI
+	uv run fastapi dev src/main.py
+
 lint: ## Проверить линтерами код в репозитории
 	ruff check ./src
 
